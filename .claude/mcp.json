@@ -2,7 +2,10 @@
   "mcpServers": {
     "supabase": {
       "transport": "http",
-      "url": "https://mcp.supabase.com/mcp?project_ref=kuiutzsobsamotosabfw"
+      "url": "https://mcp.supabase.com/mcp?project_ref=kuiutzsobsamotosabfw",
+      "headers": {
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt1aXV0enNvYnNhbW90b3NhYmZ3Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2MzQwODQwNywiZXhwIjoyMDc4OTg0NDA3fQ.wtj3hBR6-3FC6oPc3K3MqLD-yCCbnpCyTaBrCNRAwVQ"
+      }
     }
   }
 }
